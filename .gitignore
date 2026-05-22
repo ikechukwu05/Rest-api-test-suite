@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Reports
+reports/
+
+# Playwright
+playwright/.cache/
+
+# Environment variables — never commit
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store

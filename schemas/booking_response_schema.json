@@ -1,0 +1,34 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "BookingResponse",
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["bookingid", "booking"],
+    "properties": {
+        "bookingid": {
+            "type": "integer",
+            "description": "Unique booking identifier"
+        },
+        "booking": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["firstname", "lastname", "totalprice", "depositpaid", "bookingdates", "additionalneeds"],
+            "properties": {
+                "firstname":      { "type": "string" },
+                "lastname":       { "type": "string" },
+                "totalprice":     { "type": "integer" },
+                "depositpaid":    { "type": "boolean" },
+                "bookingdates": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["checkin", "checkout"],
+                    "properties": {
+                        "checkin":  { "type": "string", "format": "date" },
+                        "checkout": { "type": "string", "format": "date" }
+                    }
+                },
+                "additionalneeds": { "type": "string" }
+            }
+        }
+    }
+}
